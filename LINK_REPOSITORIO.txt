@@ -1,0 +1,11 @@
+Trabalho Prático I - CSI105 Algoritmos e Estruturas de Dados III
+
+Repositório do trabalho no GitHub:
+https://github.com/LucasECota/trabalho-aedsIII
+
+As instruções de como rodar e as evidências de funcionamento estão no
+arquivo README.md (visível na página inicial do repositório).
+
+Execução rápida (Python 3.7+, sem bibliotecas externas):
+  Terminal:           python main.py
+  Interface gráfica:  python interface.py

@@ -1,0 +1,9 @@
+# Arquivos gerados pelo Python
+__pycache__/
+*.pyc
+
+# Imagem de saída salva pela interface (não é um dado de entrada do professor)
+Datasets/1_floor.bmp
+
+# Enunciado do professor (não redistribuir)
+*.pdf
