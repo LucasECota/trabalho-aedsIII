@@ -2,6 +2,8 @@
 
 CSI105 — Algoritmos e Estruturas de Dados III — UFOP/DECSI — 2026/2
 
+**Aluno:** Lucas Emanuel Cota Carneiro — **Matrícula:** 24.1.8980
+
 O programa lê um bitmap com a planta 2D de um projeto BIM, transforma a imagem em um grafo grade e usa **busca em largura (BFS)** para encontrar um caminho do equipamento (pixel **vermelho**) até a área de manutenção (pixel **verde**). A resposta é uma sequência de setas (↑ ↓ ← →). Também há uma **interface gráfica** (ponto extra) que mostra o caminho desenhado sobre a imagem.
 
 ---

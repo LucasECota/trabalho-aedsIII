@@ -7,3 +7,6 @@ Datasets/1_floor.bmp
 
 # Enunciado do professor (não redistribuir)
 *.pdf
+
+# Arquivo compactado para o Moodle
+*.zip

@@ -1,4 +1,5 @@
 Trabalho Prático I - CSI105 Algoritmos e Estruturas de Dados III
+Aluno: Lucas Emanuel Cota Carneiro - Matrícula: 24.1.8980
 
 Repositório do trabalho no GitHub:
 https://github.com/LucasECota/trabalho-aedsIII
